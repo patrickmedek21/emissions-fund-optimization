@@ -90,7 +90,7 @@ These results depend on the assumptions and datasets used in the model and shoul
 - `capstone_project.ipynb` — supporting project analysis
 - `final-report.pdf` — complete capstone report, methodology, results, and references
 - `final-presentation.pptx` — final team presentation
-- Supporting CSV and Excel files — source data, calculations, and intermediate analytical inputs
+- `data/` — source data, calculations, and intermediate analytical inputs (CSV and Excel)
 - PNG files — selected project visualizations
 
 ## Tools & Methods
